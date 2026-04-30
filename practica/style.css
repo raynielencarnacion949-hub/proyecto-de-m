@@ -1,0 +1,136 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+
+color: aliceblue;
+background-image: url(background.jpg);
+background-repeat: none;
+background-size: cover;
+background-attachment: fixed;
+
+}
+
+
+
+form{
+justify-content: center;
+    align-items: center;
+    text-align: center;
+    border: 2px solid white;
+    width: 500px;
+    height: 550px;
+    border-radius: 10px;
+backdrop-filter: blur(20px);
+
+}
+
+
+
+ul{
+
+list-style-type: none;
+display: flex;
+align-items: center;
+justify-content: flex-end;
+gap: 50px;
+transform: translate(-50px, -20px);
+font-size: 20px;
+
+
+}
+
+
+
+.buut{
+
+
+    width: 100px;
+height: 45px;
+background: transparent;
+border: 2px solid white;
+transform: translate(800px, -50px);
+
+}
+
+
+
+
+.buut a{
+
+text-decoration: none;
+color: aliceblue;
+font-family: cursive;
+
+}
+
+
+
+form input{
+
+font-size: 29px;
+border-radius: 5px;
+border: 2px solid white;
+background: transparent;
+
+
+}
+
+
+p{
+    font-size: 20px;
+}
+
+
+.btn{
+
+font-size: 35px;
+border-radius: 4px;
+border: 2px solid white;
+background: transparent;
+width: 150px;
+height: 50px;
+}
+
+
+.btn a{
+
+text-decoration: none;
+color: rgb(255, 255, 255);
+
+}
+
+p a{
+
+text-decoration: none;
+color: blue;
+
+}
+
+
+
+.chex{
+
+ width: 25px;
+ height: 25px;
+ border-radius: 10px;
+ transform: translate(-170px);
+}
+
+
+input:hover{
+
+border-color: blue;
+transition: .3s ease;
+
+}
+
+.btn:hover{
+
+width: 160px;
+height: 60px;
+transition: .3s ease;
+
+
+}
